@@ -11,11 +11,14 @@ def query_city(city: int) -> str:
         return "<root></root>"
 
 def from_root_to_condition_text(root):
-    condition_text = root.find("current/condition/text")
+    current = root.find("current")
+    condition = current.find("condition")
+    condition_text = condition.find("text")
     return condition_text.text
 
 def from_root_to_temp_text(root):
-    temp_c = root.find("current/temp_c")
+    current = root.find("current")
+    temp_c = current.find("temp_c")
     return temp_c.text
 
 
