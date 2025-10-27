@@ -1,8 +1,10 @@
 import xml.etree.ElementTree as ET
 import requests
 
+API_KEY = "2aff849e59b9490f9f040111252010"
+
 def query_city(city: int) -> str:
-    response = requests.get(f"https://api.weatherapi.com/v1/current.xml?key=2aff849e59b9490f9f040111252010&q={city}&aqi=no")
+    response = requests.get(f"https://api.weatherapi.com/v1/current.xml?key={API_KEY}&q={city}&aqi=no")
     if response.status_code == 200:
         return response.text
     else: 
