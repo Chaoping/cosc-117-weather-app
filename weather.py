@@ -15,8 +15,8 @@ def from_root_to_condition_text(root):
     return condition_text.text
 
 def from_root_to_temp_text(root):
-    temp_f = root.find("current/temp_f")
-    return temp_f.text
+    temp_c = root.find("current/temp_c")
+    return temp_c.text
 
 
 
@@ -33,5 +33,5 @@ def main():
     temp_text = from_root_to_temp_text(root)
     condition_text = from_root_to_condition_text(root)
 
-    print(f"The weather of {city} is {condition_text}, the temperature is {temp_text}f. ")
+    print(f"The weather of {city} is {condition_text}, the temperature is {temp_text}c. ")
 main()
