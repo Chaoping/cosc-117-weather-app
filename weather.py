@@ -1,7 +1,7 @@
 import xml.etree.ElementTree as ET
 import requests
+from secrets import API_KEY
 
-API_KEY = "2aff849e59b9490f9f040111252010"
 
 def query_city(city: int) -> str:
     response = requests.get(f"https://api.weatherapi.com/v1/current.xml?key={API_KEY}&q={city}&aqi=no")
